@@ -756,21 +756,6 @@ h3 {
   box-shadow: inset 0 -3px var(--primary);
 }
 
-.inicio-mayorista {
-  max-width: 850px;
-  margin: 32px auto 0;
-  padding: 24px 16px;
-  background: var(--bg);
-  border-radius: var(--radius);
-}
-
-.inicio-mayorista .btn {
-  max-width: 100%;
-  white-space: normal;
-  color: white;
-  background: var(--text);
-}
-
 /* Con cinco opciones, permitir que el menú use otra línea antes de desbordar. */
 @media (max-width: 900px) {
   header .navbar { height: auto; }
