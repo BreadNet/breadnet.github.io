@@ -750,3 +750,56 @@ h3 {
   font-size: 40px;
   line-height: 1;
 }
+
+.navbar-nav > li > a.nav-mayorista {
+  background: var(--bg-alt);
+  box-shadow: inset 0 -3px var(--primary);
+}
+
+.inicio-mayorista {
+  max-width: 850px;
+  margin: 32px auto 0;
+  padding: 24px 16px;
+  background: var(--bg);
+  border-radius: var(--radius);
+}
+
+.inicio-mayorista .btn {
+  max-width: 100%;
+  white-space: normal;
+  color: white;
+  background: var(--text);
+}
+
+/* Con cinco opciones, permitir que el menú use otra línea antes de desbordar. */
+@media (max-width: 900px) {
+  header .navbar { height: auto; }
+  header .menu-principal {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding-block: 6px;
+  }
+  .menu-principal > .brand { order: -1; }
+  header .menu-principal .navbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    align-items: center;
+    max-width: 100%;
+  }
+  .menu-principal .navbar-nav > li > a {
+    font-size: 12px;
+    line-height: 1.3;
+    padding: 8px 6px;
+    letter-spacing: 0;
+  }
+  .menu-principal .navbar-nav .open .dropdown-menu {
+    position: absolute;
+    right: auto;
+    left: 0;
+    background: #fff;
+  }
+}

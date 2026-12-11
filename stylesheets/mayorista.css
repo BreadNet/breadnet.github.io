@@ -1,0 +1,303 @@
+.mayorista {
+  background: var(--bg);
+}
+
+.mayorista-contenido {
+  max-width: 1525px;
+  margin: auto;
+  padding: 0 clamp(16px, 4vw, 56px);
+}
+
+.mayorista-contenido section {
+  padding-block: clamp(32px, 5vw, 72px);
+  border-bottom: 1px solid var(--border);
+}
+
+.mayorista-contenido h1 {
+  margin: 14px 0 20px;
+  font-size: clamp(34px, 3.8vw, 60px);
+  text-wrap: balance;
+  line-height: 1.04;
+  letter-spacing: -.035em;
+}
+
+.mayorista-contenido h2 {
+  max-width: 34ch;
+  margin: 0 0 20px;
+  font-size: clamp(26px, 3vw, 38px);
+  line-height: 1.15;
+}
+
+.mayorista-contenido p {
+  max-width: 72ch;
+}
+
+.mayorista-kicker {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.mayorista-hero, .mayorista-catalogo {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 60px);
+}
+
+.mayorista-foto {
+  width: 100%;
+  border-radius: var(--radius);
+}
+
+.mayorista-hero {
+  grid-template-columns: 1fr 1.06fr;
+}
+
+.mayorista-hero .mayorista-foto {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.mayorista-catalogo .mayorista-foto {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.mayorista-acciones, .mayorista-atributos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 22px 0;
+  padding: 0;
+}
+
+.mayorista-atributos {
+  list-style: none;
+  font-size: 14px;
+  gap: 8px 18px;
+}
+
+.mayorista-contenido .fa {
+  color: var(--accent);
+}
+
+.mayorista-descarga, .mayorista-boton {
+  display: inline-block;
+  max-width: 100%;
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 10px 18px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+}
+
+.mayorista-boton:hover, .mayorista-boton:focus {
+  background: var(--accent);
+  color: #fff;
+}
+
+.mayorista-descarga {
+  padding: 13px 22px;
+  background: var(--accent);
+  color: white;
+}
+
+.mayorista-descarga .fa {
+  margin-right: .35em;
+  color: inherit;
+}
+
+.mayorista-descarga:hover, .mayorista-descarga:focus {
+  background: var(--text);
+  border-color: var(--text);
+  color: #fff;
+}
+
+.mayorista-institucional, .mayorista-faq {
+  max-width: 80ch;
+  margin-inline: auto;
+}
+
+.mayorista-grilla {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.4vw, 36px);
+  margin: 28px 0;
+}
+
+.mayorista-productos {
+  grid-auto-rows: 1fr;
+}
+
+.mayorista-productos article {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.mayorista-productos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+}
+
+.mayorista-grilla h3 {
+  margin: 12px 0;
+  font-size: 21px;
+}
+
+.mayorista-productos article h3, .mayorista-productos article p {
+  margin-inline: clamp(16px, 2vw, 28px);
+}
+
+.mayorista-productos article h3 {
+  margin-top: 20px;
+}
+
+.mayorista-productos article p {
+  margin-bottom: 22px;
+}
+
+.mayorista-productos h3 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.mayorista-productos h3 a:hover, .mayorista-productos h3 a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.mayorista-segmentos article {
+  padding-block-start: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.mayorista-segmentos article > .fa, .mayorista-beneficios article > .fa {
+  font-size: 20px;
+}
+
+.mayorista-beneficios article {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  align-content: start;
+  gap: 8px 14px;
+}
+
+.mayorista-beneficios article > .fa {
+  margin-top: 2px;
+}
+
+.mayorista-beneficios article h3, .mayorista-beneficios article p {
+  margin: 0;
+  grid-column: 2;
+}
+
+.mayorista-catalogo .mayorista-descarga {
+  margin: 10px 0 20px;
+}
+
+.mayorista-faq details {
+  border-bottom: 1px solid var(--border);
+}
+
+.mayorista-faq summary {
+  display: block;
+  position: relative;
+  padding: 20px 52px 20px 16px;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.mayorista-faq summary::-webkit-details-marker { display: none; }
+
+.mayorista-faq summary::before, .mayorista-faq summary::after {
+  content: "";
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  width: 14px;
+  border-top: 2px solid var(--accent);
+}
+
+.mayorista-faq summary::after { transform: rotate(90deg); }
+.mayorista-faq details[open] summary::after { display: none; }
+
+.mayorista-faq details[open] {
+  background: #fff;
+}
+
+.mayorista-faq details p {
+  margin: 0;
+  padding: 0 28px 20px 16px;
+}
+
+.mayorista :focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.mayorista-cierre {
+  padding-inline: clamp(18px, 5vw, 60px);
+  background: var(--bg-alt);
+  border-radius: var(--radius);
+}
+
+.mayorista footer {
+  background: #fff;
+  padding-bottom: 72px;
+}
+
+.mayorista-whatsapp {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #40583e;
+  color: #fff;
+  font-size: 26px;
+}
+
+.mayorista-whatsapp:hover, .mayorista-whatsapp:focus {
+  background: var(--text);
+  color: #fff;
+}
+
+@media (min-width: 1024px) {
+  .mayorista-segmentos { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .mayorista-segmentos article { grid-column: span 2; }
+  .mayorista-segmentos article:nth-last-child(-n+2) { grid-column: span 3; }
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+  .mayorista-segmentos article:last-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1023px) {
+  .mayorista-grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+  .mayorista-hero, .mayorista-catalogo {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 599px) {
+  .mayorista-grilla { grid-template-columns: 1fr; }
+}

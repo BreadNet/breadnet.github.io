@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://breadnet.com.ar/sitemap.xml

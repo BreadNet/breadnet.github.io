@@ -12,8 +12,10 @@ while ($listener.IsListening) {
     $request = $context.Request
     $response = $context.Response
     $localPath = $request.Url.LocalPath
-    if ($localPath -eq '/') { $localPath = '/index.html' }
     $filePath = Join-Path $root $localPath
+    if (Test-Path $filePath -PathType Container) {
+        $filePath = Join-Path $filePath 'index.html'
+    }
     if (Test-Path $filePath -PathType Leaf) {
         $content = [IO.File]::ReadAllBytes($filePath)
         $response.ContentType = switch ([IO.Path]::GetExtension($filePath)) {
@@ -25,6 +27,9 @@ while ($listener.IsListening) {
             '.jpeg' { 'image/jpeg' }
             '.gif'  { 'image/gif' }
             '.svg'  { 'image/svg+xml' }
+            '.xml'  { 'application/xml' }
+            '.txt'  { 'text/plain' }
+            '.pdf'  { 'application/pdf' }
             '.ico'  { 'image/x-icon' }
             default { 'application/octet-stream' }
         }
